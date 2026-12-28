@@ -9,55 +9,26 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
-font-family:Arial,sans-serif;
-background:#071426;
-color:#edf5ff;
-line-height:1.6;
-}
-header{
-background:#0b1c34;
-border-bottom:1px solid #17395b;
-position:sticky;top:0;z-index:10;
-}
-nav{
-max-width:1100px;margin:auto;padding:15px 20px;
-display:flex;justify-content:space-between;
-align-items:center;gap:15px;flex-wrap:wrap;
-}
+body{font-family:Arial,sans-serif;background:#071426;color:#edf5ff;line-height:1.6}
+header{background:#0b1c34;border-bottom:1px solid #17395b;position:sticky;top:0;z-index:10}
+nav{max-width:1100px;margin:auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
 .logo{font-size:23px;font-weight:900;color:#00c8ff}
 nav a{color:#dcecff;text-decoration:none;margin:0 7px;font-size:14px}
 nav a:hover{color:#00c8ff}
-.hero{
-min-height:440px;padding:90px 20px 70px;
-text-align:center;
-background:radial-gradient(ellipse at top,#124b79,#071426 70%);
-}
+.hero{min-height:440px;padding:90px 20px 70px;text-align:center;background:radial-gradient(ellipse at top,#124b79,#071426 70%)}
 .hero h1{font-size:clamp(35px,7vw,65px);color:#00c8ff}
 .hero p{color:#b9cce2;margin:15px auto;max-width:600px}
-.btn{
-display:inline-block;padding:12px 22px;
-background:#00aeea;color:#041525;
-border-radius:8px;text-decoration:none;
-font-weight:bold;border:0;cursor:pointer;
-margin:7px;
-}
+.btn{display:inline-block;padding:12px 22px;background:#00aeea;color:#041525;border-radius:8px;text-decoration:none;font-weight:bold;border:0;cursor:pointer;margin:7px}
 .btn:hover{background:#60d9ff}
 .btn.secondary{background:#17395b;color:white}
 section{max-width:1050px;margin:auto;padding:65px 20px}
 h2{text-align:center;color:#00c8ff;font-size:30px;margin-bottom:25px}
-.card{
-background:#0d2039;border:1px solid #1c4166;
-padding:25px;border-radius:14px;
-}
+.card{background:#0d2039;border:1px solid #1c4166;padding:25px;border-radius:14px}
 .status{text-align:center;margin-top:-30px;position:relative}
 .status h3{font-size:23px;margin-bottom:8px}
 #server-status{color:#00ff88}
 #players{color:#b9cce2}
-.ip{
-display:flex;justify-content:center;align-items:center;
-gap:10px;flex-wrap:wrap;margin-top:18px;
-}
+.ip{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px}
 .ip code{background:#071426;padding:12px 15px;border-radius:7px;color:#75ddff}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .mode{text-align:center}
@@ -70,12 +41,14 @@ gap:10px;flex-wrap:wrap;margin-top:18px;
 .discord p{margin:10px;color:#b9cce2}
 .contact{text-align:center}
 .contact a{color:#00c8ff}
-footer{
-text-align:center;padding:25px;
-background:#050e1b;color:#8198b4;
-border-top:1px solid #17395b;
-font-size:13px;
-}
+.reward{text-align:center;transition:.2s}
+.reward:hover{transform:translateY(-5px);border-color:#00c8ff}
+.reward .emoji{font-size:48px;margin-bottom:10px}
+.reward h3{color:#00c8ff;font-size:21px;margin-bottom:8px}
+.reward p{color:#b9cce2;min-height:75px}
+.reward-tag{display:inline-block;background:#123d53;color:#65dfff;padding:5px 12px;border-radius:20px;font-size:12px;margin:10px 0}
+.shop-intro{text-align:center;color:#b9cce2;margin:-12px auto 25px;max-width:650px}
+footer{text-align:center;padding:25px;background:#050e1b;color:#8198b4;border-top:1px solid #17395b;font-size:13px}
 @media(max-width:600px){
 nav{justify-content:center}
 nav div:last-child{text-align:center}
@@ -92,6 +65,7 @@ nav a{display:inline-block;margin:5px}
 <div>
 <a href="#start">Start</a>
 <a href="#tryby">Tryby</a>
+<a href="#sklep">Nagrody</a>
 <a href="#regulamin">Regulamin</a>
 <a href="#discord">Discord</a>
 <a href="#kontakt">Kontakt</a>
@@ -133,6 +107,51 @@ nav a{display:inline-block;margin:5px}
 <h3>Creative</h3>
 <p>Puść wodze wyobraźni! Buduj niesamowite konstrukcje i realizuj swoje pomysły.</p>
 </div>
+</div>
+</section>
+
+<!-- SKLEP Z NAGRODAMI -->
+<section id="sklep">
+<h2>🎁 Sklep z nagrodami</h2>
+<p class="shop-intro">
+Nagrody dla aktywnych graczy! Zdobywaj je podczas eventów,
+questów i konkursów organizowanych na naszym serwerze.
+</p>
+
+<div class="grid">
+
+<div class="card reward">
+<div class="emoji">👑</div>
+<h3>VIP na 7 dni</h3>
+<span class="reward-tag">RANGA</span>
+<p>Odbierz specjalną rangę VIP i korzystaj z jej przywilejów przez 7 dni.</p>
+<a class="btn" href="https://discord.gg/6xJsNBnAQ" target="_blank" rel="noopener">Jak zdobyć?</a>
+</div>
+
+<div class="card reward">
+<div class="emoji">⚔️</div>
+<h3>Miecz eventowy</h3>
+<span class="reward-tag">PRZEDMIOT</span>
+<p>Wyjątkowy miecz jako nagroda za udział i zwycięstwo w evencie.</p>
+<a class="btn" href="https://discord.gg/6xJsNBnAQ" target="_blank" rel="noopener">Jak zdobyć?</a>
+</div>
+
+<div class="card reward">
+<div class="emoji">🏗️</div>
+<h3>Zestaw budowniczego</h3>
+<span class="reward-tag">ZESTAW</span>
+<p>Paczka materiałów, która pomoże Ci realizować pomysły budowlane.</p>
+<a class="btn" href="https://discord.gg/6xJsNBnAQ" target="_blank" rel="noopener">Jak zdobyć?</a>
+</div>
+
+<div class="card reward">
+<div class="emoji">💎</div>
+<h3>Nagroda specjalna</h3>
+<span class="reward-tag">SPECJALNE</span>
+<p>Unikalna nagroda dostępna podczas wybranych konkursów i wydarzeń.</p>
+<a class="btn" href="https://discord.gg/6xJsNBnAQ" target="_blank" rel="noopener">Jak zdobyć?</a>
+</div>
+
 </div>
 </section>
 
