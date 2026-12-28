@@ -570,7 +570,7 @@ async function updateServerStatus() {
 
         const data = await response.json();
 
-        if (data.online === true) {
+        if (data.online === false) {
             const online = data.players?.online ?? 0;
             const max = data.players?.max ?? "?";
 
@@ -580,7 +580,7 @@ async function updateServerStatus() {
                 online + " / " + max
             );
 
-        } else if (data.online === false) {
+        } else if (data.online === true) {
             setStatus(
                 "unknown",
                 "BRAK POTWIERDZENIA STATUSU",
