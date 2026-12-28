@@ -1,3 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<title>FajnyMinecraft | Serwer Minecraft</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,sans-serif;
+background:#071426;
+color:#edf5ff;
+line-height:1.6;
+}
+header{
+background:#0b1c34;
+border-bottom:1px solid #17395b;
+position:sticky;top:0;z-index:10;
+}
+nav{
+max-width:1100px;margin:auto;padding:15px 20px;
+display:flex;justify-content:space-between;
+align-items:center;gap:15px;flex-wrap:wrap;
+}
+.logo{font-size:23px;font-weight:900;color:#00c8ff}
+nav a{color:#dcecff;text-decoration:none;margin:0 7px;font-size:14px}
+nav a:hover{color:#00c8ff}
+.hero{
+min-height:440px;padding:90px 20px 70px;
+text-align:center;
+background:radial-gradient(ellipse at top,#124b79,#071426 70%);
+}
+.hero h1{font-size:clamp(35px,7vw,65px);color:#00c8ff}
+.hero p{color:#b9cce2;margin:15px auto;max-width:600px}
+.btn{
+display:inline-block;padding:12px 22px;
+background:#00aeea;color:#041525;
+border-radius:8px;text-decoration:none;
+font-weight:bold;border:0;cursor:pointer;
+margin:7px;
+}
+.btn:hover{background:#60d9ff}
+.btn.secondary{background:#17395b;color:white}
+section{max-width:1050px;margin:auto;padding:65px 20px}
+h2{text-align:center;color:#00c8ff;font-size:30px;margin-bottom:25px}
+.card{
+background:#0d2039;border:1px solid #1c4166;
+padding:25px;border-radius:14px;
+}
+.status{text-align:center;margin-top:-30px;position:relative}
+.status h3{font-size:23px;margin-bottom:8px}
+#server-status{color:#00ff88}
+#players{color:#b9cce2}
+.ip{
+display:flex;justify-content:center;align-items:center;
+gap:10px;flex-wrap:wrap;margin-top:18px;
+}
+.ip code{background:#071426;padding:12px 15px;border-radius:7px;color:#75ddff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.mode{text-align:center}
+.mode .emoji{font-size:45px}
+.mode h3{color:#00c8ff;font-size:23px;margin:10px}
+.mode p{color:#b9cce2}
+.rules{max-width:750px;margin:auto}
+.rules li{margin:10px 0;color:#d4e4f6}
+.discord{text-align:center}
+.discord p{margin:10px;color:#b9cce2}
+.contact{text-align:center}
+.contact a{color:#00c8ff}
+footer{
+text-align:center;padding:25px;
+background:#050e1b;color:#8198b4;
+border-top:1px solid #17395b;
+font-size:13px;
+}
+@media(max-width:600px){
+nav{justify-content:center}
+nav div:last-child{text-align:center}
+nav a{display:inline-block;margin:5px}
+.hero{padding-top:65px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">⚡ FAJNYMINECRAFT</div>
+<div>
+<a href="#start">Start</a>
+<a href="#tryby">Tryby</a>
+<a href="#regulamin">Regulamin</a>
+<a href="#discord">Discord</a>
+<a href="#kontakt">Kontakt</a>
+</div>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="start">
+<h1>FAJNYMINECRAFT</h1>
+<p>Dołącz do naszej społeczności Minecraft! Buduj, odkrywaj i baw się razem z innymi graczami.</p>
+<a href="#tryby" class="btn">Poznaj tryby</a>
+<a href="#discord" class="btn secondary">Dołącz na Discord</a>
+</div>
+
+<section>
+<div class="card status">
+<h2>Status serwera</h2>
+<h3 id="server-status">SPRAWDZANIE...</h3>
+<p id="players">Dane niedostępne</p>
+<div class="ip">
+<code id="server-ip">fajnyminecraft.aternos.me:39872</code>
+<button class="btn" onclick="copyIP()">Kopiuj IP</button>
+</div>
+<p id="copy-message" style="color:#00ff88;margin-top:8px"></p>
+</div>
+</section>
+
+<section id="tryby">
+<h2>Nasze tryby</h2>
+<div class="grid">
+<div class="card mode">
+<div class="emoji">⛏️</div>
+<h3>Survival</h3>
+<p>Przetrwaj, zdobywaj surowce, rozwijaj swoją bazę i poznawaj świat razem z innymi graczami.</p>
+</div>
+<div class="card mode">
+<div class="emoji">🎨</div>
+<h3>Creative</h3>
+<p>Puść wodze wyobraźni! Buduj niesamowite konstrukcje i realizuj swoje pomysły.</p>
+</div>
+</div>
+</section>
+
+<section id="regulamin">
+<h2>Regulamin serwera</h2>
+<div class="card rules">
+<ol>
+<li>Szanuj innych graczy i administrację.</li>
+<li>Zakaz używania cheatów, hacków i niedozwolonych modyfikacji.</li>
+<li>Nie griefuj i nie niszcz cudzych budowli.</li>
+<li>Nie spamuj i nie reklamuj innych serwerów.</li>
+<li>Nie wykorzystuj błędów serwera do zdobywania korzyści.</li>
+<li>Stosuj się do poleceń administracji.</li>
+<li>Przestrzegaj zasad Discorda i Minecrafta.</li>
+</ol>
+</div>
+</section>
+
+<section id="discord">
+<h2>Nasza społeczność</h2>
+<div class="card discord">
+<h3>💬 Dołącz do Discorda!</h3>
+<p>Rozmawiaj z graczami, sprawdzaj ogłoszenia i bierz udział w wydarzeniach.</p>
+<a class="btn" href="https://discord.gg/6xJsNBnAQ" target="_blank" rel="noopener">DOŁĄCZ NA DISCORD</a>
+</div>
+</section>
+
+<section id="kontakt">
+<h2>Kontakt</h2>
+<div class="card contact">
+<p>Masz pytanie lub chcesz się z nami skontaktować?</p>
+<p>Email: <a href="mailto:trinalfire01319@outlook.com">trinalfire01319@outlook.com</a></p>
+<p>Discord: <a href="https://discord.gg/6xJsNBnAQ">FajnyMinecraft</a></p>
+</div>
+</section>
+</main>
+
+<footer>
+© 2026 FajnyMinecraft. Wszystkie prawa zastrzeżone.
+</footer>
+
+<script>
 async function updateServerStatus() {
     const statusElement = document.getElementById("server-status");
     const playersElement = document.getElementById("players");
@@ -7,32 +184,45 @@ async function updateServerStatus() {
             "https://api.mcsrvstat.us/3/fajnyminecraft.aternos.me:39872?t=" + Date.now()
         );
 
-        if (!response.ok) {
-            throw new Error("API error");
-        }
+        if (!response.ok) throw new Error("API error");
 
         const data = await response.json();
 
         if (data.online === false) {
             statusElement.textContent = "SERWER ONLINE (TEST)";
             statusElement.style.color = "#00ff88";
-            playersElement.textContent = "Dane niedostępne";
         } else if (data.online === true) {
             statusElement.textContent = "SERWER OFFLINE (TEST)";
             statusElement.style.color = "#ff4444";
-            playersElement.textContent = "Dane niedostępne";
         } else {
             statusElement.textContent = "BRAK DANYCH";
             statusElement.style.color = "#ffaa00";
-            playersElement.textContent = "Dane niedostępne";
         }
+
+        playersElement.textContent = "Gracze: dane niedostępne";
 
     } catch (error) {
         statusElement.textContent = "BRAK DANYCH";
         statusElement.style.color = "#ffaa00";
-        playersElement.textContent = "Dane niedostępne";
+        playersElement.textContent = "Gracze: dane niedostępne";
+    }
+}
+
+async function copyIP() {
+    const ip = "fajnyminecraft.aternos.me:39872";
+    const message = document.getElementById("copy-message");
+
+    try {
+        await navigator.clipboard.writeText(ip);
+        message.textContent = "✓ IP skopiowane!";
+    } catch (error) {
+        message.textContent = "IP: " + ip;
     }
 }
 
 updateServerStatus();
 setInterval(updateServerStatus, 60000);
+</script>
+
+</body>
+</html>
